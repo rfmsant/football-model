@@ -1930,5 +1930,12 @@
   "lat": 44.7321,
   "lon": 8.62269,
   "approx": true
+ },
+ "D2|Magdeburg": {
+  "query": "magdeburg",
+  "place": "Magdeburg",
+  "lat": 52.13129,
+  "lon": 11.63189,
+  "approx": true
  }
 }

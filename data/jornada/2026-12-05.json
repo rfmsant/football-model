@@ -1,0 +1,225 @@
+{
+ "league": "Liga Portugal Betclic",
+ "generated_at": "2026-12-05T15:49:55Z",
+ "round_start": "2026-12-05",
+ "round_end": "2026-12-07",
+ "games": [
+  {
+   "match": "Santa Clara v Porto",
+   "date": "2026-12-05",
+   "time": "18:00",
+   "chances": {
+    "H": 0.117,
+    "D": 0.221,
+    "A": 0.662,
+    "over25": 0.488,
+    "btts": 0.445
+   },
+   "prices": {
+    "H": 7.34,
+    "D": 4.24,
+    "A": 1.42,
+    "over25": 1.91,
+    "under25": 1.82
+   },
+   "best": [],
+   "closest": {
+    "market": "1X2",
+    "selection": "A",
+    "label": "Porto to win",
+    "p_model": 0.6619,
+    "odds": 1.42,
+    "odds_source": "real",
+    "value": -0.0601,
+    "min_odds": 1.48,
+    "researched": null
+   }
+  },
+  {
+   "match": "Sp Braga v Arouca",
+   "date": "2026-12-05",
+   "time": "20:30",
+   "chances": {
+    "H": 0.621,
+    "D": 0.224,
+    "A": 0.155,
+    "over25": 0.492,
+    "btts": 0.445
+   },
+   "prices": {
+    "H": 1.55,
+    "D": 3.91,
+    "A": 5.55,
+    "over25": 1.87,
+    "under25": 1.84
+   },
+   "best": [],
+   "closest": {
+    "market": "BTTS",
+    "selection": "No",
+    "label": "Both teams NOT to score",
+    "p_model": 0.5546,
+    "odds": 1.75,
+    "odds_source": "estimated",
+    "value": -0.0294,
+    "min_odds": 1.77,
+    "researched": null
+   }
+  },
+  {
+   "match": "Estrela v Gil Vicente",
+   "date": "2026-12-06",
+   "time": "15:30",
+   "chances": {
+    "H": 0.33,
+    "D": 0.29,
+    "A": 0.38,
+    "over25": 0.458,
+    "btts": 0.511
+   },
+   "prices": {
+    "H": 2.76,
+    "D": 3.21,
+    "A": 2.46,
+    "over25": 2.0,
+    "under25": 1.74
+   },
+   "best": [],
+   "closest": {
+    "market": "O/U 2.5",
+    "selection": "Under",
+    "label": "Under 2.5 goals",
+    "p_model": 0.542,
+    "odds": 1.74,
+    "odds_source": "real",
+    "value": -0.0569,
+    "min_odds": 1.81,
+    "researched": null
+   }
+  },
+  {
+   "match": "Rio Ave v Casa Pia",
+   "date": "2026-12-06",
+   "time": "15:30",
+   "chances": {
+    "H": 0.421,
+    "D": 0.292,
+    "A": 0.287,
+    "over25": 0.463,
+    "btts": 0.517
+   },
+   "prices": {
+    "H": 2.2,
+    "D": 3.26,
+    "A": 3.15,
+    "over25": 2.0,
+    "under25": 1.74
+   },
+   "best": [],
+   "closest": {
+    "market": "O/U 2.5",
+    "selection": "Under",
+    "label": "Under 2.5 goals",
+    "p_model": 0.537,
+    "odds": 1.74,
+    "odds_source": "real",
+    "value": -0.0656,
+    "min_odds": 1.82,
+    "researched": null
+   }
+  },
+  {
+   "match": "Estoril v Guimaraes",
+   "date": "2026-12-06",
+   "time": "18:00",
+   "chances": {
+    "H": 0.265,
+    "D": 0.257,
+    "A": 0.478,
+    "over25": 0.552,
+    "btts": 0.563
+   },
+   "prices": {
+    "H": 3.32,
+    "D": 3.45,
+    "A": 2.04,
+    "over25": 1.71,
+    "under25": 2.04
+   },
+   "best": [],
+   "closest": {
+    "market": "1X2",
+    "selection": "A",
+    "label": "Guimaraes to win",
+    "p_model": 0.4779,
+    "odds": 2.04,
+    "odds_source": "real",
+    "value": -0.0251,
+    "min_odds": 2.05,
+    "researched": null
+   }
+  },
+  {
+   "match": "Famalicao v Academico Viseu",
+   "date": "2026-12-06",
+   "time": "20:30",
+   "chances": {
+    "H": 0.479,
+    "D": 0.284,
+    "A": 0.238,
+    "over25": 0.478,
+    "btts": 0.532
+   },
+   "prices": {
+    "H": 2.0,
+    "D": 3.26,
+    "A": 3.71,
+    "over25": 1.96,
+    "under25": 1.77
+   },
+   "best": [],
+   "closest": {
+    "market": "1X2",
+    "selection": "H",
+    "label": "Famalicao to win",
+    "p_model": 0.4787,
+    "odds": 2.0,
+    "odds_source": "real",
+    "value": -0.0426,
+    "min_odds": 2.05,
+    "researched": null
+   }
+  },
+  {
+   "match": "Alverca v Moreirense",
+   "date": "2026-12-07",
+   "time": "20:15",
+   "chances": {
+    "H": 0.478,
+    "D": 0.278,
+    "A": 0.244,
+    "over25": 0.468,
+    "btts": 0.517
+   },
+   "prices": {
+    "H": 1.91,
+    "D": 3.34,
+    "A": 3.89,
+    "over25": 2.01,
+    "under25": 1.73
+   },
+   "best": [],
+   "closest": {
+    "market": "Draw no bet",
+    "selection": "A",
+    "label": "Moreirense draw no bet",
+    "p_model": 0.3377,
+    "odds": 2.73,
+    "odds_source": "estimated",
+    "value": -0.0564,
+    "min_odds": 2.88,
+    "researched": null
+   }
+  }
+ ]
+}
