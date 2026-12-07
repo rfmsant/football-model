@@ -1,71 +1,9 @@
 {
  "league": "Liga Portugal Betclic",
- "generated_at": "2026-12-06T15:50:41Z",
- "round_start": "2026-12-06",
+ "generated_at": "2026-12-07T19:56:45Z",
+ "round_start": "2026-12-07",
  "round_end": "2026-12-07",
  "games": [
-  {
-   "match": "Estoril v Guimaraes",
-   "date": "2026-12-06",
-   "time": "18:00",
-   "chances": {
-    "H": 0.265,
-    "D": 0.257,
-    "A": 0.478,
-    "over25": 0.552,
-    "btts": 0.563
-   },
-   "prices": {
-    "H": 3.32,
-    "D": 3.45,
-    "A": 2.04,
-    "over25": 1.71,
-    "under25": 2.04
-   },
-   "best": [],
-   "closest": {
-    "market": "1X2",
-    "selection": "A",
-    "label": "Guimaraes to win",
-    "p_model": 0.4779,
-    "odds": 2.04,
-    "odds_source": "real",
-    "value": -0.0251,
-    "min_odds": 2.05,
-    "researched": null
-   }
-  },
-  {
-   "match": "Famalicao v Academico Viseu",
-   "date": "2026-12-06",
-   "time": "20:30",
-   "chances": {
-    "H": 0.479,
-    "D": 0.284,
-    "A": 0.238,
-    "over25": 0.478,
-    "btts": 0.532
-   },
-   "prices": {
-    "H": 2.0,
-    "D": 3.26,
-    "A": 3.71,
-    "over25": 1.96,
-    "under25": 1.77
-   },
-   "best": [],
-   "closest": {
-    "market": "1X2",
-    "selection": "H",
-    "label": "Famalicao to win",
-    "p_model": 0.4787,
-    "odds": 2.0,
-    "odds_source": "real",
-    "value": -0.0426,
-    "min_odds": 2.05,
-    "researched": null
-   }
-  },
   {
    "match": "Alverca v Moreirense",
    "date": "2026-12-07",

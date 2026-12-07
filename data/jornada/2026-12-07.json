@@ -1,0 +1,39 @@
+{
+ "league": "Liga Portugal Betclic",
+ "generated_at": "2026-12-07T19:56:45Z",
+ "round_start": "2026-12-07",
+ "round_end": "2026-12-07",
+ "games": [
+  {
+   "match": "Alverca v Moreirense",
+   "date": "2026-12-07",
+   "time": "20:15",
+   "chances": {
+    "H": 0.478,
+    "D": 0.278,
+    "A": 0.244,
+    "over25": 0.468,
+    "btts": 0.517
+   },
+   "prices": {
+    "H": 1.91,
+    "D": 3.34,
+    "A": 3.89,
+    "over25": 2.01,
+    "under25": 1.73
+   },
+   "best": [],
+   "closest": {
+    "market": "Draw no bet",
+    "selection": "A",
+    "label": "Moreirense draw no bet",
+    "p_model": 0.3377,
+    "odds": 2.73,
+    "odds_source": "estimated",
+    "value": -0.0564,
+    "min_odds": 2.88,
+    "researched": null
+   }
+  }
+ ]
+}
