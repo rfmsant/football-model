@@ -1937,5 +1937,12 @@
   "lat": 52.13129,
   "lon": 11.63189,
   "approx": true
+ },
+ "EC|Tamworth": {
+  "query": "tamworth",
+  "place": "Tamworth",
+  "lat": 52.63399,
+  "lon": -1.69587,
+  "approx": true
  }
 }

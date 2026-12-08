@@ -1,0 +1,287 @@
+{
+ "league": "Liga Portugal Betclic",
+ "generated_at": "2026-12-08T18:47:18Z",
+ "round_start": "2026-12-11",
+ "round_end": "2026-12-14",
+ "games": [
+  {
+   "match": "Academico Viseu v Arouca",
+   "date": "2026-12-11",
+   "time": "20:15",
+   "chances": {
+    "H": 0.348,
+    "D": 0.285,
+    "A": 0.367,
+    "over25": 0.485,
+    "btts": 0.529
+   },
+   "prices": {
+    "H": 2.6,
+    "D": 3.21,
+    "A": 2.52,
+    "over25": 1.91,
+    "under25": 1.81
+   },
+   "best": [],
+   "closest": {
+    "market": "O/U 2.5",
+    "selection": "Under",
+    "label": "Under 2.5 goals",
+    "p_model": 0.5145,
+    "odds": 1.81,
+    "odds_source": "real",
+    "value": -0.0688,
+    "min_odds": 1.9,
+    "researched": null
+   }
+  },
+  {
+   "match": "Estoril v Santa Clara",
+   "date": "2026-12-12",
+   "time": "15:30",
+   "chances": {
+    "H": 0.323,
+    "D": 0.294,
+    "A": 0.382,
+    "over25": 0.455,
+    "btts": 0.48
+   },
+   "prices": {
+    "H": 2.76,
+    "D": 3.14,
+    "A": 2.41,
+    "over25": 2.02,
+    "under25": 1.7
+   },
+   "best": [],
+   "closest": {
+    "market": "BTTS",
+    "selection": "No",
+    "label": "Both teams NOT to score",
+    "p_model": 0.5201,
+    "odds": 1.84,
+    "odds_source": "estimated",
+    "value": -0.043,
+    "min_odds": 1.88,
+    "researched": null
+   }
+  },
+  {
+   "match": "Maritimo v Rio Ave",
+   "date": "2026-12-12",
+   "time": "18:00",
+   "chances": {
+    "H": 0.437,
+    "D": 0.294,
+    "A": 0.269,
+    "over25": 0.45,
+    "btts": 0.489
+   },
+   "prices": {
+    "H": 2.09,
+    "D": 3.23,
+    "A": 3.27,
+    "over25": 2.02,
+    "under25": 1.71
+   },
+   "best": [],
+   "closest": {
+    "market": "O/U 2.5",
+    "selection": "Under",
+    "label": "Under 2.5 goals",
+    "p_model": 0.55,
+    "odds": 1.71,
+    "odds_source": "real",
+    "value": -0.0595,
+    "min_odds": 1.78,
+    "researched": null
+   }
+  },
+  {
+   "match": "Gil Vicente v Sp Lisbon",
+   "date": "2026-12-12",
+   "time": "20:30",
+   "chances": {
+    "H": 0.192,
+    "D": 0.234,
+    "A": 0.575,
+    "over25": 0.515,
+    "btts": 0.495
+   },
+   "prices": {
+    "H": 4.68,
+    "D": 3.82,
+    "A": 1.62,
+    "over25": 1.78,
+    "under25": 1.92
+   },
+   "best": [],
+   "closest": {
+    "market": "BTTS",
+    "selection": "No",
+    "label": "Both teams NOT to score",
+    "p_model": 0.5049,
+    "odds": 1.86,
+    "odds_source": "estimated",
+    "value": -0.0609,
+    "min_odds": 1.94,
+    "researched": null
+   }
+  },
+  {
+   "match": "Casa Pia v Nacional",
+   "date": "2026-12-13",
+   "time": "15:30",
+   "chances": {
+    "H": 0.41,
+    "D": 0.292,
+    "A": 0.298,
+    "over25": 0.437,
+    "btts": 0.494
+   },
+   "prices": {
+    "H": 2.2,
+    "D": 3.17,
+    "A": 3.09,
+    "over25": 2.06,
+    "under25": 1.68
+   },
+   "best": [],
+   "closest": {
+    "market": "O/U 2.5",
+    "selection": "Under",
+    "label": "Under 2.5 goals",
+    "p_model": 0.5634,
+    "odds": 1.68,
+    "odds_source": "real",
+    "value": -0.0535,
+    "min_odds": 1.74,
+    "researched": null
+   }
+  },
+  {
+   "match": "Moreirense v Famalicao",
+   "date": "2026-12-13",
+   "time": "15:30",
+   "chances": {
+    "H": 0.287,
+    "D": 0.282,
+    "A": 0.43,
+    "over25": 0.428,
+    "btts": 0.476
+   },
+   "prices": {
+    "H": 3.19,
+    "D": 3.17,
+    "A": 2.15,
+    "over25": 2.16,
+    "under25": 1.62
+   },
+   "best": [],
+   "closest": {
+    "market": "O/U 2.5",
+    "selection": "Under",
+    "label": "Under 2.5 goals",
+    "p_model": 0.5724,
+    "odds": 1.62,
+    "odds_source": "real",
+    "value": -0.0727,
+    "min_odds": 1.71,
+    "researched": null
+   }
+  },
+  {
+   "match": "Guimaraes v Alverca",
+   "date": "2026-12-13",
+   "time": "18:00",
+   "chances": {
+    "H": 0.474,
+    "D": 0.272,
+    "A": 0.255,
+    "over25": 0.505,
+    "btts": 0.543
+   },
+   "prices": {
+    "H": 1.92,
+    "D": 3.39,
+    "A": 3.62,
+    "over25": 1.89,
+    "under25": 1.83
+   },
+   "best": [],
+   "closest": {
+    "market": "O/U 2.5",
+    "selection": "Over",
+    "label": "Over 2.5 goals",
+    "p_model": 0.5055,
+    "odds": 1.89,
+    "odds_source": "real",
+    "value": -0.0446,
+    "min_odds": 1.94,
+    "researched": null
+   }
+  },
+  {
+   "match": "Porto v Estrela",
+   "date": "2026-12-13",
+   "time": "20:30",
+   "chances": {
+    "H": 0.807,
+    "D": 0.137,
+    "A": 0.056,
+    "over25": 0.646,
+    "btts": 0.461
+   },
+   "prices": {
+    "H": 1.15,
+    "D": 6.76,
+    "A": 13.07,
+    "over25": 1.5,
+    "under25": 2.48
+   },
+   "best": [],
+   "closest": {
+    "market": "O/U 2.5",
+    "selection": "Over",
+    "label": "Over 2.5 goals",
+    "p_model": 0.6461,
+    "odds": 1.5,
+    "odds_source": "real",
+    "value": -0.0309,
+    "min_odds": 1.52,
+    "researched": null
+   }
+  },
+  {
+   "match": "Benfica v Sp Braga",
+   "date": "2026-12-14",
+   "time": "20:15",
+   "chances": {
+    "H": 0.645,
+    "D": 0.211,
+    "A": 0.144,
+    "over25": 0.624,
+    "btts": 0.561
+   },
+   "prices": {
+    "H": 1.41,
+    "D": 4.4,
+    "A": 6.06,
+    "over25": 1.55,
+    "under25": 2.26
+   },
+   "best": [],
+   "closest": {
+    "market": "O/U 2.5",
+    "selection": "Over",
+    "label": "Over 2.5 goals",
+    "p_model": 0.6244,
+    "odds": 1.55,
+    "odds_source": "real",
+    "value": -0.0322,
+    "min_odds": 1.57,
+    "researched": null
+   }
+  }
+ ]
+}
