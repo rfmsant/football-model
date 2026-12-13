@@ -1944,5 +1944,19 @@
   "lat": 52.63399,
   "lon": -1.69587,
   "approx": true
+ },
+ "F2|Sochaux": {
+  "query": "sochaux",
+  "place": "Sochaux",
+  "lat": 47.50808,
+  "lon": 6.82748,
+  "approx": true
+ },
+ "F2|Montpellier": {
+  "query": "montpellier",
+  "place": "Montpellier",
+  "lat": 43.61093,
+  "lon": 3.87635,
+  "approx": true
  }
 }
