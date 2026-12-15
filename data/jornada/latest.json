@@ -1,39 +1,7 @@
 {
  "league": "Liga Portugal Betclic",
- "generated_at": "2026-12-13T21:57:39Z",
- "round_start": "2026-12-14",
- "round_end": "2026-12-14",
- "games": [
-  {
-   "match": "Benfica v Sp Braga",
-   "date": "2026-12-14",
-   "time": "20:15",
-   "chances": {
-    "H": 0.665,
-    "D": 0.203,
-    "A": 0.132,
-    "over25": 0.62,
-    "btts": 0.545
-   },
-   "prices": {
-    "H": 1.44,
-    "D": 4.48,
-    "A": 6.17,
-    "over25": 1.55,
-    "under25": 2.33
-   },
-   "best": [],
-   "closest": {
-    "market": "O/U 2.5",
-    "selection": "Over",
-    "label": "Over 2.5 goals",
-    "p_model": 0.6203,
-    "odds": 1.55,
-    "odds_source": "real",
-    "value": -0.0385,
-    "min_odds": 1.58,
-    "researched": null
-   }
-  }
- ]
+ "generated_at": "2026-12-15T02:10:08Z",
+ "round_start": null,
+ "round_end": null,
+ "games": []
 }
