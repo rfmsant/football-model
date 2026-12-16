@@ -1958,5 +1958,12 @@
   "lat": 43.61093,
   "lon": 3.87635,
   "approx": true
+ },
+ "D2|Cottbus": {
+  "query": "cottbus",
+  "place": "Cottbus",
+  "lat": 51.75769,
+  "lon": 14.32888,
+  "approx": true
  }
 }
