@@ -1965,5 +1965,12 @@
   "lat": 51.75769,
   "lon": 14.32888,
   "approx": true
+ },
+ "P1|Estrela": {
+  "query": "estrela",
+  "place": "Estrela",
+  "lat": 38.2688,
+  "lon": -7.38902,
+  "approx": true
  }
 }
