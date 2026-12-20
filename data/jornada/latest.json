@@ -1,81 +1,19 @@
 {
  "league": "Liga Portugal Betclic",
- "generated_at": "2026-12-19T12:32:23Z",
- "round_start": "2026-12-19",
+ "generated_at": "2026-12-20T12:39:14Z",
+ "round_start": "2026-12-20",
  "round_end": "2026-12-22",
  "games": [
-  {
-   "match": "Alverca v Gil Vicente",
-   "date": "2026-12-19",
-   "time": "18:00",
-   "chances": {
-    "H": 0.359,
-    "D": 0.301,
-    "A": 0.34,
-    "over25": 0.444,
-    "btts": 0.534
-   },
-   "prices": {
-    "H": 2.55,
-    "D": 3.13,
-    "A": 2.74,
-    "over25": 2.09,
-    "under25": 1.68
-   },
-   "best": [],
-   "closest": {
-    "market": "BTTS",
-    "selection": "Yes",
-    "label": "Both teams to score",
-    "p_model": 0.5343,
-    "odds": 1.77,
-    "odds_source": "estimated",
-    "value": -0.0543,
-    "min_odds": 1.83,
-    "researched": null
-   }
-  },
-  {
-   "match": "Arouca v Casa Pia",
-   "date": "2026-12-19",
-   "time": "20:30",
-   "chances": {
-    "H": 0.496,
-    "D": 0.288,
-    "A": 0.216,
-    "over25": 0.458,
-    "btts": 0.509
-   },
-   "prices": {
-    "H": 1.85,
-    "D": 3.36,
-    "A": 4.18,
-    "over25": 2.06,
-    "under25": 1.71
-   },
-   "best": [],
-   "closest": {
-    "market": "O/U 2.5",
-    "selection": "Over",
-    "label": "Over 2.5 goals",
-    "p_model": 0.4581,
-    "odds": 2.06,
-    "odds_source": "real",
-    "value": -0.0563,
-    "min_odds": 2.14,
-    "researched": null
-   }
-  },
   {
    "match": "Nacional v Moreirense",
    "date": "2026-12-20",
    "time": "15:30",
    "chances": {
-    "H": 0.361,
-    "D": 0.315,
-    "A": 0.324,
-    "over25": 0.415,
-    "btts": 0.491
+    "H": 0.358,
+    "D": 0.318,
+    "A": 0.323,
+    "over25": 0.417,
+    "btts": 0.487
    },
    "prices": {
     "H": 2.55,
@@ -89,11 +27,11 @@
     "market": "Draw no bet",
     "selection": "H",
     "label": "Nacional draw no bet",
-    "p_model": 0.5268,
+    "p_model": 0.526,
     "odds": 1.73,
     "odds_source": "estimated",
-    "value": -0.0607,
-    "min_odds": 1.84,
+    "value": -0.0614,
+    "min_odds": 1.85,
     "researched": null
    }
   },
@@ -103,10 +41,10 @@
    "time": "18:00",
    "chances": {
     "H": 0.457,
-    "D": 0.285,
-    "A": 0.258,
-    "over25": 0.487,
-    "btts": 0.511
+    "D": 0.288,
+    "A": 0.255,
+    "over25": 0.495,
+    "btts": 0.521
    },
    "prices": {
     "H": 1.99,
@@ -117,14 +55,14 @@
    },
    "best": [],
    "closest": {
-    "market": "BTTS",
-    "selection": "No",
-    "label": "Both teams NOT to score",
-    "p_model": 0.4891,
-    "odds": 1.93,
-    "odds_source": "estimated",
-    "value": -0.056,
-    "min_odds": 2.0,
+    "market": "O/U 2.5",
+    "selection": "Over",
+    "label": "Over 2.5 goals",
+    "p_model": 0.4946,
+    "odds": 1.91,
+    "odds_source": "real",
+    "value": -0.0553,
+    "min_odds": 1.98,
     "researched": null
    }
   },
@@ -133,11 +71,11 @@
    "date": "2026-12-20",
    "time": "20:30",
    "chances": {
-    "H": 0.384,
-    "D": 0.291,
-    "A": 0.325,
+    "H": 0.385,
+    "D": 0.289,
+    "A": 0.326,
     "over25": 0.439,
-    "btts": 0.485
+    "btts": 0.499
    },
    "prices": {
     "H": 2.35,
@@ -151,11 +89,11 @@
     "market": "1X2",
     "selection": "A",
     "label": "Guimaraes to win",
-    "p_model": 0.3245,
+    "p_model": 0.3261,
     "odds": 2.92,
     "odds_source": "real",
-    "value": -0.0525,
-    "min_odds": 3.02,
+    "value": -0.0478,
+    "min_odds": 3.01,
     "researched": null
    }
   },
@@ -164,11 +102,11 @@
    "date": "2026-12-21",
    "time": "18:45",
    "chances": {
-    "H": 0.06,
-    "D": 0.103,
-    "A": 0.837,
+    "H": 0.061,
+    "D": 0.107,
+    "A": 0.832,
     "over25": 0.743,
-    "btts": 0.512
+    "btts": 0.491
    },
    "prices": {
     "H": 15.88,
@@ -179,14 +117,14 @@
    },
    "best": [],
    "closest": {
-    "market": "O/U 2.5",
+    "market": "O/U 3.5",
     "selection": "Under",
-    "label": "Under 2.5 goals",
-    "p_model": 0.2566,
-    "odds": 3.62,
+    "label": "Under 3.5 goals",
+    "p_model": 0.4633,
+    "odds": 2.02,
     "odds_source": "real",
-    "value": -0.0711,
-    "min_odds": 3.82,
+    "value": -0.0641,
+    "min_odds": 2.12,
     "researched": null
    }
   },
@@ -195,11 +133,11 @@
    "date": "2026-12-21",
    "time": "20:45",
    "chances": {
-    "H": 0.126,
-    "D": 0.206,
-    "A": 0.667,
-    "over25": 0.536,
-    "btts": 0.492
+    "H": 0.127,
+    "D": 0.21,
+    "A": 0.662,
+    "over25": 0.535,
+    "btts": 0.479
    },
    "prices": {
     "H": 6.6,
@@ -210,14 +148,14 @@
    },
    "best": [],
    "closest": {
-    "market": "1X2",
-    "selection": "A",
-    "label": "Porto to win",
-    "p_model": 0.6674,
-    "odds": 1.43,
+    "market": "O/U 2.5",
+    "selection": "Over",
+    "label": "Over 2.5 goals",
+    "p_model": 0.5353,
+    "odds": 1.77,
     "odds_source": "real",
-    "value": -0.0456,
-    "min_odds": 1.47,
+    "value": -0.0525,
+    "min_odds": 1.83,
     "researched": null
    }
   },
@@ -226,29 +164,29 @@
    "date": "2026-12-22",
    "time": "18:45",
    "chances": {
-    "H": 0.683,
+    "H": 0.684,
     "D": 0.195,
-    "A": 0.122,
-    "over25": 0.586,
-    "btts": 0.529
+    "A": 0.121,
+    "over25": 0.583,
+    "btts": 0.546
    },
    "prices": {
     "H": 1.37,
     "D": 4.5,
-    "A": 7.08,
+    "A": 7.1,
     "over25": 1.65,
     "under25": 2.1
    },
    "best": [],
    "closest": {
-    "market": "O/U 2.5",
-    "selection": "Over",
-    "label": "Over 2.5 goals",
-    "p_model": 0.5861,
-    "odds": 1.65,
-    "odds_source": "real",
-    "value": -0.0329,
-    "min_odds": 1.67,
+    "market": "BTTS",
+    "selection": "Yes",
+    "label": "Both teams to score",
+    "p_model": 0.5457,
+    "odds": 1.78,
+    "odds_source": "estimated",
+    "value": -0.0287,
+    "min_odds": 1.8,
     "researched": null
    }
   },
@@ -257,16 +195,16 @@
    "date": "2026-12-22",
    "time": "20:45",
    "chances": {
-    "H": 0.797,
-    "D": 0.13,
-    "A": 0.074,
-    "over25": 0.711,
+    "H": 0.802,
+    "D": 0.126,
+    "A": 0.071,
+    "over25": 0.707,
     "btts": 0.555
    },
    "prices": {
     "H": 1.15,
-    "D": 7.23,
-    "A": 11.75,
+    "D": 7.31,
+    "A": 11.94,
     "over25": 1.34,
     "under25": 3.05
    },
@@ -275,11 +213,11 @@
     "market": "BTTS",
     "selection": "Yes",
     "label": "Both teams to score",
-    "p_model": 0.5553,
-    "odds": 1.74,
+    "p_model": 0.5551,
+    "odds": 1.75,
     "odds_source": "estimated",
-    "value": -0.0338,
-    "min_odds": 1.76,
+    "value": -0.0286,
+    "min_odds": 1.77,
     "researched": null
    }
   }
