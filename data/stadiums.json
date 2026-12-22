@@ -1972,5 +1972,19 @@
   "lat": 38.2688,
   "lon": -7.38902,
   "approx": true
+ },
+ "SC3|Annan Athletic": {
+  "query": "annan",
+  "place": "Annan",
+  "lat": 54.98839,
+  "lon": -3.25647,
+  "approx": true
+ },
+ "SC3|Forfar": {
+  "query": "forfar",
+  "place": "Forfar",
+  "lat": 56.64382,
+  "lon": -2.89001,
+  "approx": true
  }
 }
