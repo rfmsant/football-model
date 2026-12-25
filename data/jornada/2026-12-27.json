@@ -1,6 +1,6 @@
 {
  "league": "Liga Portugal Betclic",
- "generated_at": "2026-12-24T14:06:55Z",
+ "generated_at": "2026-12-25T14:04:00Z",
  "round_start": "2026-12-27",
  "round_end": "2026-12-30",
  "games": [
@@ -9,29 +9,29 @@
    "date": "2026-12-27",
    "time": "15:30",
    "chances": {
-    "H": 0.474,
-    "D": 0.269,
+    "H": 0.47,
+    "D": 0.273,
     "A": 0.257,
-    "over25": 0.472,
-    "btts": 0.513
+    "over25": 0.473,
+    "btts": 0.508
    },
    "prices": {
-    "H": 1.93,
-    "D": 3.31,
-    "A": 3.64,
-    "over25": 2.0,
-    "under25": 1.73
+    "H": 1.97,
+    "D": 3.37,
+    "A": 3.65,
+    "over25": 1.98,
+    "under25": 1.75
    },
    "best": [],
    "closest": {
-    "market": "O/U 2.5",
-    "selection": "Over",
-    "label": "Over 2.5 goals",
-    "p_model": 0.4716,
-    "odds": 2.0,
+    "market": "1X2",
+    "selection": "A",
+    "label": "Estrela to win",
+    "p_model": 0.2571,
+    "odds": 3.65,
     "odds_source": "real",
-    "value": -0.0568,
-    "min_odds": 2.08,
+    "value": -0.0616,
+    "min_odds": 3.81,
     "researched": null
    }
   },
@@ -40,29 +40,29 @@
    "date": "2026-12-28",
    "time": "18:00",
    "chances": {
-    "H": 0.181,
-    "D": 0.249,
-    "A": 0.571,
-    "over25": 0.486,
-    "btts": 0.428
+    "H": 0.176,
+    "D": 0.247,
+    "A": 0.578,
+    "over25": 0.49,
+    "btts": 0.469
    },
    "prices": {
-    "H": 5.08,
-    "D": 3.65,
-    "A": 1.6,
-    "over25": 1.88,
-    "under25": 1.83
+    "H": 4.95,
+    "D": 3.72,
+    "A": 1.64,
+    "over25": 1.87,
+    "under25": 1.84
    },
    "best": [],
    "closest": {
     "market": "BTTS",
     "selection": "No",
     "label": "Both teams NOT to score",
-    "p_model": 0.5715,
-    "odds": 1.75,
+    "p_model": 0.5306,
+    "odds": 1.8,
     "odds_source": "estimated",
-    "value": 0.0001,
-    "min_odds": 1.71,
+    "value": -0.0449,
+    "min_odds": 1.85,
     "researched": null
    }
   },
@@ -71,17 +71,17 @@
    "date": "2026-12-28",
    "time": "18:45",
    "chances": {
-    "H": 0.458,
-    "D": 0.283,
-    "A": 0.259,
-    "over25": 0.462,
-    "btts": 0.511
+    "H": 0.452,
+    "D": 0.286,
+    "A": 0.262,
+    "over25": 0.458,
+    "btts": 0.505
    },
    "prices": {
-    "H": 2.0,
-    "D": 3.23,
-    "A": 3.48,
-    "over25": 2.03,
+    "H": 2.04,
+    "D": 3.28,
+    "A": 3.52,
+    "over25": 2.04,
     "under25": 1.7
    },
    "best": [],
@@ -89,11 +89,11 @@
     "market": "O/U 2.5",
     "selection": "Over",
     "label": "Over 2.5 goals",
-    "p_model": 0.462,
-    "odds": 2.03,
+    "p_model": 0.4584,
+    "odds": 2.04,
     "odds_source": "real",
-    "value": -0.0621,
-    "min_odds": 2.12,
+    "value": -0.0649,
+    "min_odds": 2.14,
     "researched": null
    }
   },
@@ -102,62 +102,60 @@
    "date": "2026-12-28",
    "time": "20:45",
    "chances": {
-    "H": 0.866,
-    "D": 0.099,
+    "H": 0.874,
+    "D": 0.09,
     "A": 0.036,
-    "over25": 0.732,
-    "btts": 0.504
+    "over25": 0.715,
+    "btts": 0.43
    },
    "prices": {
-    "H": 1.07,
-    "D": 9.45,
-    "A": 21.92,
+    "H": 1.09,
+    "D": 9.53,
+    "A": 20.22,
     "over25": 1.32,
-    "under25": 3.25
+    "under25": 3.15
    },
-   "best": [
-    {
-     "market": "BTTS",
-     "selection": "Yes",
-     "label": "Both teams to score",
-     "p_model": 0.5042,
-     "odds": 2.1,
-     "odds_source": "estimated",
-     "value": 0.0588,
-     "min_odds": 1.94,
-     "researched": null
-    }
-   ],
-   "closest": null
+   "best": [],
+   "closest": {
+    "market": "O/U 2.5",
+    "selection": "Over",
+    "label": "Over 2.5 goals",
+    "p_model": 0.7152,
+    "odds": 1.32,
+    "odds_source": "real",
+    "value": -0.0559,
+    "min_odds": 1.37,
+    "researched": null
+   }
   },
   {
    "match": "Casa Pia v Famalicao",
    "date": "2026-12-29",
    "time": "18:45",
    "chances": {
-    "H": 0.294,
+    "H": 0.295,
     "D": 0.276,
-    "A": 0.43,
-    "over25": 0.441,
-    "btts": 0.475
+    "A": 0.428,
+    "over25": 0.443,
+    "btts": 0.476
    },
    "prices": {
     "H": 2.97,
     "D": 3.22,
     "A": 2.22,
     "over25": 2.08,
-    "under25": 1.66
+    "under25": 1.67
    },
    "best": [],
    "closest": {
     "market": "1X2",
     "selection": "A",
     "label": "Famalicao to win",
-    "p_model": 0.43,
+    "p_model": 0.4285,
     "odds": 2.22,
     "odds_source": "real",
-    "value": -0.0454,
-    "min_odds": 2.28,
+    "value": -0.0487,
+    "min_odds": 2.29,
     "researched": null
    }
   },
@@ -166,29 +164,29 @@
    "date": "2026-12-29",
    "time": "20:45",
    "chances": {
-    "H": 0.556,
-    "D": 0.242,
-    "A": 0.202,
-    "over25": 0.647,
-    "btts": 0.63
+    "H": 0.57,
+    "D": 0.24,
+    "A": 0.189,
+    "over25": 0.663,
+    "btts": 0.632
    },
    "prices": {
-    "H": 1.67,
-    "D": 3.95,
-    "A": 4.03,
-    "over25": 1.48,
-    "under25": 2.4
+    "H": 1.63,
+    "D": 3.98,
+    "A": 4.23,
+    "over25": 1.49,
+    "under25": 2.58
    },
    "best": [],
    "closest": {
-    "market": "O/U 2.5",
+    "market": "O/U 3.5",
     "selection": "Over",
-    "label": "Over 2.5 goals",
-    "p_model": 0.647,
-    "odds": 1.48,
+    "label": "Over 3.5 goals",
+    "p_model": 0.4442,
+    "odds": 2.23,
     "odds_source": "real",
-    "value": -0.0424,
-    "min_odds": 1.51,
+    "value": -0.0094,
+    "min_odds": 2.21,
     "researched": null
    }
   },
@@ -197,16 +195,16 @@
    "date": "2026-12-30",
    "time": "20:15",
    "chances": {
-    "H": 0.359,
+    "H": 0.356,
     "D": 0.275,
-    "A": 0.366,
+    "A": 0.368,
     "over25": 0.512,
     "btts": 0.531
    },
    "prices": {
-    "H": 2.5,
-    "D": 3.25,
-    "A": 2.52,
+    "H": 2.53,
+    "D": 3.26,
+    "A": 2.51,
     "over25": 1.82,
     "under25": 1.89
    },
@@ -215,10 +213,10 @@
     "market": "BTTS",
     "selection": "No",
     "label": "Both teams NOT to score",
-    "p_model": 0.4693,
-    "odds": 1.99,
+    "p_model": 0.4692,
+    "odds": 2.0,
     "odds_source": "estimated",
-    "value": -0.0661,
+    "value": -0.0616,
     "min_odds": 2.09,
     "researched": null
    }

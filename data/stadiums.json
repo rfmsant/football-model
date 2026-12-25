@@ -1986,5 +1986,12 @@
   "lat": 56.64382,
   "lon": -2.89001,
   "approx": true
+ },
+ "SC2|Airdrie Utd": {
+  "query": "airdrie",
+  "place": "Airdrie",
+  "lat": 55.86602,
+  "lon": -3.98025,
+  "approx": true
  }
 }
