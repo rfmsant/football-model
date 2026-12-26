@@ -1,6 +1,6 @@
 {
  "league": "Liga Portugal Betclic",
- "generated_at": "2026-12-25T14:04:00Z",
+ "generated_at": "2026-12-26T13:28:17Z",
  "round_start": "2026-12-27",
  "round_end": "2026-12-30",
  "games": [
@@ -134,7 +134,7 @@
    "time": "18:45",
    "chances": {
     "H": 0.295,
-    "D": 0.276,
+    "D": 0.277,
     "A": 0.428,
     "over25": 0.443,
     "btts": 0.476
@@ -142,7 +142,7 @@
    "prices": {
     "H": 2.97,
     "D": 3.22,
-    "A": 2.22,
+    "A": 2.23,
     "over25": 2.08,
     "under25": 1.67
    },
@@ -151,10 +151,10 @@
     "market": "1X2",
     "selection": "A",
     "label": "Famalicao to win",
-    "p_model": 0.4285,
-    "odds": 2.22,
+    "p_model": 0.4278,
+    "odds": 2.23,
     "odds_source": "real",
-    "value": -0.0487,
+    "value": -0.046,
     "min_odds": 2.29,
     "researched": null
    }
@@ -164,29 +164,29 @@
    "date": "2026-12-29",
    "time": "20:45",
    "chances": {
-    "H": 0.57,
-    "D": 0.24,
-    "A": 0.189,
-    "over25": 0.663,
-    "btts": 0.632
+    "H": 0.569,
+    "D": 0.241,
+    "A": 0.19,
+    "over25": 0.646,
+    "btts": 0.624
    },
    "prices": {
     "H": 1.63,
     "D": 3.98,
     "A": 4.23,
     "over25": 1.49,
-    "under25": 2.58
+    "under25": 2.41
    },
    "best": [],
    "closest": {
-    "market": "O/U 3.5",
+    "market": "O/U 2.5",
     "selection": "Over",
-    "label": "Over 3.5 goals",
-    "p_model": 0.4442,
-    "odds": 2.23,
+    "label": "Over 2.5 goals",
+    "p_model": 0.6464,
+    "odds": 1.49,
     "odds_source": "real",
-    "value": -0.0094,
-    "min_odds": 2.21,
+    "value": -0.0369,
+    "min_odds": 1.52,
     "researched": null
    }
   },
@@ -195,7 +195,7 @@
    "date": "2026-12-30",
    "time": "20:15",
    "chances": {
-    "H": 0.356,
+    "H": 0.357,
     "D": 0.275,
     "A": 0.368,
     "over25": 0.512,
@@ -203,20 +203,20 @@
    },
    "prices": {
     "H": 2.53,
-    "D": 3.26,
-    "A": 2.51,
+    "D": 3.27,
+    "A": 2.52,
     "over25": 1.82,
-    "under25": 1.89
+    "under25": 1.9
    },
    "best": [],
    "closest": {
     "market": "BTTS",
     "selection": "No",
     "label": "Both teams NOT to score",
-    "p_model": 0.4692,
+    "p_model": 0.4687,
     "odds": 2.0,
     "odds_source": "estimated",
-    "value": -0.0616,
+    "value": -0.0626,
     "min_odds": 2.09,
     "researched": null
    }

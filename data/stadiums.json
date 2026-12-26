@@ -1993,5 +1993,12 @@
   "lat": 55.86602,
   "lon": -3.98025,
   "approx": true
+ },
+ "I2|Pisa": {
+  "query": "pisa",
+  "place": "Pisa",
+  "lat": 43.70853,
+  "lon": 10.4036,
+  "approx": true
  }
 }
