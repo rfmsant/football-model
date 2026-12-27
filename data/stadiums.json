@@ -2000,5 +2000,12 @@
   "lat": 43.70853,
   "lon": 10.4036,
   "approx": true
+ },
+ "EC|Scunthorpe": {
+  "query": "scunthorpe",
+  "place": "Scunthorpe",
+  "lat": 53.57905,
+  "lon": -0.65437,
+  "approx": true
  }
 }
