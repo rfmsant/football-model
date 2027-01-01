@@ -2007,5 +2007,26 @@
   "lat": 53.57905,
   "lon": -0.65437,
   "approx": true
+ },
+ "EC|Forest Green": {
+  "query": "forest green",
+  "place": "Forest Green",
+  "lat": 51.16118,
+  "lon": -0.39662,
+  "approx": true
+ },
+ "F2|Clermont": {
+  "query": "clermont",
+  "place": "Clermont-Ferrand",
+  "lat": 45.77969,
+  "lon": 3.08682,
+  "approx": true
+ },
+ "F2|Pau FC": {
+  "query": "pau",
+  "place": "Pau",
+  "lat": 43.31117,
+  "lon": -0.35583,
+  "approx": true
  }
 }
